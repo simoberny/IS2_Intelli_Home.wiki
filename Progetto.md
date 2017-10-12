@@ -4,7 +4,7 @@
 * Simone Bernabè 181046
 * Matteo Dalponte 181390
 * Andrea Filippi 181598
-* Donato Pellegrino
+* Donato Pellegrino 180306
 
 
 ### Progetto scelto: 
