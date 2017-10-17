@@ -18,6 +18,7 @@ working...
 ##Plan Presentation
 
 >A chi è destinato:
+
 Il sistema è destinato a tutte le utenze che hanno bisogno di controllare virtualmente e da un unica postazione tutti gli attuatori della propria abitazione, ovunque la persona si trovi utilizzando semplicemente uno smartphone o un tablet.
 
 >Stuttura del progetto:
