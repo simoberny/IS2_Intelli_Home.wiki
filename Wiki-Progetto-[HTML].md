@@ -128,32 +128,32 @@
 <tbody>
 <tr style="height: 57px;">
 <td style="width: 41.5114px;">
-<p><span style="font-weight: 400;">chi</span></p>
+<p><span style="font-weight: 400;">Chi</span></p>
 </td>
 <td style="width: 161.489px;">
-<p><span style="font-weight: 400;">funzionalit&agrave;</span></p>
+<p><span style="font-weight: 400;">Funzionalit&agrave;</span></p>
 </td>
 <td style="width: 755px;">
-<p><span style="font-weight: 400;">descrizione</span></p>
+<p><span style="font-weight: 400;">Descrizione</span></p>
 </td>
 <td style="width: 63px;">
-<p><span style="font-weight: 400;">importanza</span></p>
+<p><span style="font-weight: 400;">Importanza</span></p>
 <p><span style="font-weight: 400;">(1/10)</span></p>
 </td>
 </tr>
 <tr>
 <td style="width: 41.5114px;">
-<p><span style="font-weight: 400;">utente</span></p>
+<p><span style="font-weight: 400;">Utente</span></p>
 </td>
 <td style="width: 161.489px;">
-<p><span style="font-weight: 400;">ordinare oggetti online</span></p>
+<p><span style="font-weight: 400;">Ordinare oggetti online</span></p>
 </td>
 <td style="width: 755px;">
-<p><span style="font-weight: 400;">possibilit&agrave; di utilizzare e-commerce dall&rsquo; applicazione</span></p>
+<p><span style="font-weight: 400;">Possibilit&agrave; di utilizzare e-commerce dall&rsquo; applicazione</span></p>
 <p><span style="font-weight: 400;">Esempio:</span></p>
 <ul>
-<li style="font-weight: 400;"><span style="font-weight: 400;">ordinare su Amazon oggetti</span></li>
-<li style="font-weight: 400;"><span style="font-weight: 400;">ordinare la cena</span></li>
+<li style="font-weight: 400;"><span style="font-weight: 400;">Ordinare su Amazon oggetti</span></li>
+<li style="font-weight: 400;"><span style="font-weight: 400;">Ordinare la cena</span></li>
 </ul>
 </td>
 <td style="width: 63px;">
@@ -162,13 +162,13 @@
 </tr>
 <tr>
 <td style="width: 41.5114px;">
-<p><span style="font-weight: 400;">utente</span></p>
+<p><span style="font-weight: 400;">Utente</span></p>
 </td>
 <td style="width: 161.489px;">
-<p><span style="font-weight: 400;">effettuare brevi ricerche</span></p>
+<p><span style="font-weight: 400;">Effettuare brevi ricerche</span></p>
 </td>
 <td style="width: 755px;">
-<p><span style="font-weight: 400;">risposte brevi a domande precise</span></p>
+<p><span style="font-weight: 400;">Risposte brevi a domande precise</span></p>
 <p><span style="font-weight: 400;">Esempio:</span></p>
 <ul>
 <li style="font-weight: 400;"><span style="font-weight: 400;">U: &ldquo;quanti anni ha giovanni muciaccia?&ldquo;</span></li>
@@ -181,13 +181,13 @@
 </tr>
 <tr>
 <td style="width: 41.5114px;">
-<p><span style="font-weight: 400;">utente</span></p>
+<p><span style="font-weight: 400;">Utente</span></p>
 </td>
 <td style="width: 161.489px;">
-<p><span style="font-weight: 400;">meteo</span></p>
+<p><span style="font-weight: 400;">Meteo</span></p>
 </td>
 <td style="width: 755px;">
-<p><span style="font-weight: 400;">info automatiche / su richiesta sul meteo locale</span></p>
+<p><span style="font-weight: 400;">Info automatiche / su richiesta sul meteo locale</span></p>
 <p><span style="font-weight: 400;">Esempio:</span></p>
 <ul>
 <li style="font-weight: 400;"><span style="font-weight: 400;">U: &ldquo;oggi piove?&rdquo;</span></li>
