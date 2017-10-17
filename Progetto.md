@@ -16,7 +16,7 @@ Progetto di gestione per una casa domotica
 
 ### Mockup
 
-![Mockup](https://i.imgur.com/1Pdy7Yc.jpg)
+![Mockup](https://i.imgur.com/kJO5l7C.jpg)
 
 ### Preview live
 
