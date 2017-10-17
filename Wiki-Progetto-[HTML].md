@@ -43,7 +43,7 @@
 <p><span style="font-weight: 400;">Informazioni raccolte dall&rsquo; incontro con il signor Rossi Luca in data 15/08/17 e successivamente modificate a sua richiesta la settimana successiva.</span></p>
 <p><span style="font-weight: 400;">Il lavoro &egrave; stato per ora suddiviso in due release per permettere un feedback immediato, per la seconda release sono solo state raccolte alcune informazioni su quali potrebbero essere le feature desiderate dal cliente ma non necessarie per la prima demo.</span></p>
 <p>&nbsp;</p>
-<p><strong>prima release</strong></p>
+<p><strong>Prima release</strong></p>
 <table style="width: 1042px;">
 <tbody>
 <tr style="height: 57px;">
@@ -123,7 +123,7 @@
 </tbody>
 </table>
 <p>&nbsp;</p>
-<p><strong>seconda release</strong></p>
+<p><strong>Seconda release</strong></p>
 <table style="width: 1040px;">
 <tbody>
 <tr style="height: 57px;">
