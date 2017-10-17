@@ -19,6 +19,13 @@ working...
 
 Il sistema è destinato a tutte le utenze che hanno bisogno di controllare virtualmente e da un unica postazione tutti gli attuatori della propria abitazione, ovunque la persona si trovi utilizzando semplicemente uno smartphone o un tablet.
 
+l'obiettivo consiste nel rendere l'abitazione inteliggente in modo da farla adattare alle abitudini di chi la abita.
+
+L'utente potrà impartire comandi la cui esecuzione è immediata, oppure chiedere che una determinata azione venga eseguita in momenti ed in condizioni precise.
+
+esempi di comandi intelligenti nel Mockup
+
+
 ## Plan Presentation
 
 La parte software si può dividere concettualmente in diversi blocchi funzionali:
