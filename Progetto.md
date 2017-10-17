@@ -14,10 +14,10 @@ Progetto di gestione per una casa domotica
 
 >API utilizzate: API.ai
 
-## Mockup
+### Mockup
 working...
 
-## A chi è destinato:
+### A chi è destinato:
 
 Il sistema è destinato a tutte le utenze che hanno bisogno di controllare virtualmente e da un unica postazione tutti gli attuatori della propria abitazione, ovunque la persona si trovi utilizzando semplicemente uno smartphone o un tablet.
 
@@ -28,7 +28,7 @@ L'utente potrà impartire comandi la cui esecuzione è immediata, oppure chieder
 esempi di comandi intelligenti nel Mockup
 
 
-## Plan Presentation
+### Plan Presentation
 
 La parte software si può dividere concettualmente in diversi blocchi funzionali:
 
@@ -46,6 +46,15 @@ La parte software si può dividere concettualmente in diversi blocchi funzionali
      Inoltre dovrà controllare gli output fisici della scheda raspberry.
 
 Il codice generato, il server node js e tutti i programmi di corredo (es database) verranno eseguiti sulla board raspberry che funzionerà come server e controllerà I/O su GPIO.
+
+
+### Users Stories
+
+Informazioni raccolte dall’ incontro con il signor Rossi Luca in data 15/08/17 e successivamente modificate a sua richiesta la settimana successiva.
+Il lavoro è stato per ora suddiviso in due release per permettere un feedback immediato, per la seconda release sono solo state raccolte alcune informazioni su quali potrebbero essere le feature desiderate dal cliente ma non necessarie per la prima demo.
+
+
+
 
 
 
