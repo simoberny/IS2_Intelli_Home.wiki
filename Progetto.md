@@ -1,5 +1,3 @@
-
-***
 # Wiki progetto di Ingegneria del software 2
 
 ### Gruppo:
@@ -61,9 +59,3 @@ Il lavoro è stato per ora suddiviso in due release per permettere un feedback i
 ![Mockup](https://i.imgur.com/GGJWAwp.jpg)
 
 ![Mockup](https://i.imgur.com/CY3J5NF.jpg)
-
-
-
-
-
-***
