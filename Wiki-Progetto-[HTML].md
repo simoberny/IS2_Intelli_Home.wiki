@@ -39,7 +39,6 @@
 <p>Il codice generato, il server node js e tutti i programmi di corredo (es database) verranno eseguiti sulla board raspberry che funzioner&agrave; come server e controller&agrave; I/O su GPIO.</p>
 <p><span style="font-weight: 400;">&nbsp;</span></p>
 <h3>User stories</h3>
-<p>&nbsp;</p>
 <p><span style="font-weight: 400;">Informazioni raccolte dall&rsquo; incontro con il signor Rossi Luca in data 15/08/17 e successivamente modificate a sua richiesta la settimana successiva.</span></p>
 <p><span style="font-weight: 400;">Il lavoro &egrave; stato per ora suddiviso in due release per permettere un feedback immediato, per la seconda release sono solo state raccolte alcune informazioni su quali potrebbero essere le feature desiderate dal cliente ma non necessarie per la prima demo.</span></p>
 <p>&nbsp;</p>
