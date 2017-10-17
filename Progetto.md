@@ -15,7 +15,12 @@ Progetto di gestione per una casa domotica
 >API utilizzate: API.ai
 
 ### Mockup
-working...
+
+![Mockup](https://i.imgur.com/iiBq62P.jpg)
+
+### Preview live
+
+![GifMockup](https://i.imgur.com/OHFhEyP.gif)
 
 ### A chi è destinato:
 
