@@ -15,13 +15,11 @@ Progetto di gestione per una casa domotica
 ## Mockup
 working...
 
-##Plan Presentation
-
->A chi è destinato:
-
+## A chi è destinato:
 Il sistema è destinato a tutte le utenze che hanno bisogno di controllare virtualmente e da un unica postazione tutti gli attuatori della propria abitazione, ovunque la persona si trovi utilizzando semplicemente uno smartphone o un tablet.
 
->Stuttura del progetto:
+## Plan Presentation
+# Stuttura del progetto:
 
 La parte software si può dividere concettualmente in diversi blocchi funzionali:
 
