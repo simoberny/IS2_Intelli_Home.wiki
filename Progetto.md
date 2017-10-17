@@ -31,17 +31,17 @@ esempi di comandi intelligenti nel Mockup
 La parte software si può dividere concettualmente in diversi blocchi funzionali:
 
 ##### FRONT-END per gli input e la visualizzazione degli stati della casa (da realizzare con html css e node js) :
-	pulsanti per azioni dirette su attuatori e visulizzazione stati
-	box di messaggistica
-	pulsante di input vocali (API.ai)
+pulsanti per azioni dirette su attuatori e visulizzazione stati
+box di messaggistica
+pulsante di input vocali (API.ai)
 
 ##### ELABORAZIONE INPUT e RISPOSTE ALL’UTENTE (api.ai su node js):
 tramite api di machine learning su testo (API.ai) gli input di messaggistica e gli input vocali vengono rielaborati per ottenere comandi interpretabili da codice backend come azioni 	fisiche su attuatori.
 API.ai dovrà inoltre rispondere agli input per poter dialogare con l’utente.
 
 ##### OUTPUT (node js,  libreria database e libreria controllo GPIO raspberry):
-	il software di backend dovrà gestire il database contenente i dispositivi da controllare 	presenti nella casa e gli stati degli stessi.
-	Inoltre dovrà controllare gli output fisici della scheda raspberry.
+il software di backend dovrà gestire il database contenente i dispositivi da controllare 	presenti nella casa e gli stati degli stessi.
+Inoltre dovrà controllare gli output fisici della scheda raspberry.
 
 Il codice generato, il server node js e tutti i programmi di corredo (es database) verranno eseguiti sulla board raspberry che funzionerà come server e controllerà I/O su GPIO.
 
