@@ -48,28 +48,28 @@
 <tbody>
 <tr style="height: 57px;">
 <td style="height: 57px; width: 42.5057px;">
-<p><span style="font-weight: 400;">chi</span></p>
+<p><span style="font-weight: 400;">Chi</span></p>
 </td>
 <td style="height: 57px; width: 165.494px;">
-<p><span style="font-weight: 400;">funzionalit&agrave;</span></p>
+<p><span style="font-weight: 400;">Funzionalit&agrave;</span></p>
 </td>
 <td style="height: 57px; width: 754px;">
-<p><span style="font-weight: 400;">descrizione</span></p>
+<p><span style="font-weight: 400;">Descrizione</span></p>
 </td>
 <td style="height: 57px; width: 61px;">
-<p><span style="font-weight: 400;">importanza</span></p>
+<p><span style="font-weight: 400;">Importanza</span></p>
 <p><span style="font-weight: 400;">(1/10)</span></p>
 </td>
 </tr>
 <tr style="height: 121px;">
 <td style="height: 121px; width: 42.5057px;">
-<p><span style="font-weight: 400;">utente</span></p>
+<p><span style="font-weight: 400;">Utente</span></p>
 </td>
 <td style="height: 121px; width: 165.494px;">
-<p><span style="font-weight: 400;">comando attuatori casa tramite gui</span></p>
+<p><span style="font-weight: 400;">Comando attuatori casa tramite gui</span></p>
 </td>
 <td style="height: 121px; width: 754px;">
-<p><span style="font-weight: 400;">possibilit&agrave; di comandare e visualizzare lo stato attuale degli attuatori presenti nella casa intelligente, senza aiuti ma attraverso dei semplici comandi</span></p>
+<p><span style="font-weight: 400;">Possibilit&agrave; di comandare e visualizzare lo stato attuale degli attuatori presenti nella casa intelligente, senza aiuti ma attraverso dei semplici comandi</span></p>
 <p><span style="font-weight: 400;">Esempio:</span></p>
 <ul>
 <li style="font-weight: 400;"><span style="font-weight: 400;">on/off</span></li>
@@ -83,17 +83,17 @@
 </tr>
 <tr style="height: 94px;">
 <td style="height: 94px; width: 42.5057px;">
-<p><span style="font-weight: 400;">utente</span></p>
+<p><span style="font-weight: 400;">Utente</span></p>
 </td>
 <td style="height: 94px; width: 165.494px;">
-<p><span style="font-weight: 400;">impostazione eventi temporizzati</span></p>
+<p><span style="font-weight: 400;">Impostazione eventi temporizzati</span></p>
 </td>
 <td style="height: 94px; width: 754px;">
-<p><span style="font-weight: 400;">impostare azioni future. </span></p>
+<p><span style="font-weight: 400;">Impostare azioni future. </span></p>
 <p><span style="font-weight: 400;">Esempio:</span></p>
 <ul>
 <li style="font-weight: 400;"><span style="font-weight: 400;">eventi in programma (accensione &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;riscaldamento, forno ecc.) </span></li>
-<li style="font-weight: 400;"><span style="font-weight: 400;">avvio scenari (accensione luci, apertura tapparelle, e radio per sveglia )</span></li>
+<li style="font-weight: 400;"><span style="font-weight: 400;">Avvio scenari (accensione luci, apertura tapparelle, e radio per sveglia )</span></li>
 </ul>
 </td>
 <td style="height: 94px; width: 61px;">
@@ -102,18 +102,18 @@
 </tr>
 <tr style="height: 121.42px;">
 <td style="height: 121.42px; width: 42.5057px;">
-<p><span style="font-weight: 400;">utente</span></p>
+<p><span style="font-weight: 400;">Utente</span></p>
 </td>
 <td style="height: 121.42px; width: 165.494px;">
-<p><span style="font-weight: 400;">riconoscimento vocale</span></p>
+<p><span style="font-weight: 400;">Riconoscimento vocale</span></p>
 </td>
 <td style="height: 121.42px; width: 754px;">
-<p><span style="font-weight: 400;">possibilit&agrave; di avere una conversazione intelligente capace di interagire con l&rsquo; utente per confermare o eventualmente chiedere ulteriori informazioni utili</span></p>
+<p><span style="font-weight: 400;">Possibilit&agrave; di avere una conversazione intelligente capace di interagire con l&rsquo; utente per confermare o eventualmente chiedere ulteriori informazioni utili</span></p>
 <p><span style="font-weight: 400;">Esempio:</span></p>
 <ul>
-<li style="font-weight: 400;"><span style="font-weight: 400;">accensione luce</span></li>
-<li style="font-weight: 400;"><span style="font-weight: 400;">impostazione sveglia</span></li>
-<li style="font-weight: 400;"><span style="font-weight: 400;">avvio radio</span></li>
+<li style="font-weight: 400;"><span style="font-weight: 400;">Accensione luce</span></li>
+<li style="font-weight: 400;"><span style="font-weight: 400;">Impostazione sveglia</span></li>
+<li style="font-weight: 400;"><span style="font-weight: 400;">Avvio radio</span></li>
 </ul>
 </td>
 <td style="height: 121.42px; width: 61px;">
