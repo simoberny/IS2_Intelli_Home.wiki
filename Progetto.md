@@ -58,9 +58,9 @@ Il codice generato, il server node js e tutti i programmi di corredo (es databas
 Informazioni raccolte dall’ incontro con il signor Rossi Luca in data 15/08/17 e successivamente modificate a sua richiesta la settimana successiva.
 Il lavoro è stato per ora suddiviso in due release per permettere un feedback immediato, per la seconda release sono solo state raccolte alcune informazioni su quali potrebbero essere le feature desiderate dal cliente ma non necessarie per la prima demo.
 
+![Mockup](https://i.imgur.com/GGJWAwp.jpg)
 
-
-
+![Mockup](https://i.imgur.com/CY3J5NF.jpg)
 
 
 
