@@ -99,26 +99,26 @@
 <p><span style="font-weight: 400;">3 </span></p>
 </td>
 </tr>
-<tr style="height: 121.42px;">
-<td style="height: 121.42px; width: 42.5057px;">
+<tr>
+<td style="width: 41.5114px;">
 <p><span style="font-weight: 400;">Utente</span></p>
 </td>
-<td style="height: 121.42px; width: 165.494px;">
-<p><span style="font-weight: 400;">Riconoscimento vocale</span></p>
+<td style="width: 161.489px;">
+<p><span style="font-weight: 400;">Meteo</span></p>
 </td>
-<td style="height: 121.42px; width: 754px;">
-<p><span style="font-weight: 400;">Possibilit&agrave; di avere una conversazione intelligente capace di interagire con l&rsquo; utente per confermare o eventualmente chiedere ulteriori informazioni utili</span></p>
+<td style="width: 755px;">
+<p><span style="font-weight: 400;">Info automatiche / su richiesta sul meteo locale</span></p>
 <p><span style="font-weight: 400;">Esempio:</span></p>
 <ul>
-<li style="font-weight: 400;"><span style="font-weight: 400;">Accensione luce</span></li>
-<li style="font-weight: 400;"><span style="font-weight: 400;">Impostazione sveglia</span></li>
-<li style="font-weight: 400;"><span style="font-weight: 400;">Avvio radio</span></li>
+<li style="font-weight: 400;"><span style="font-weight: 400;">U: &ldquo;oggi piove?&rdquo;</span></li>
+<li style="font-weight: 400;"><span style="font-weight: 400;">S: &ldquo;buongiorno, oggi &egrave; previsto sole a trento&rdquo;</span></li>
 </ul>
 </td>
-<td style="height: 121.42px; width: 61px;">
+<td style="width: 63px;">
 <p><span style="font-weight: 400;">3</span></p>
 </td>
 </tr>
+
 </tbody>
 </table>
 <p>&nbsp;</p>
@@ -159,44 +159,27 @@
 <p><span style="font-weight: 400;">2</span></p>
 </td>
 </tr>
-<tr>
-<td style="width: 41.5114px;">
+<tr style="height: 121.42px;">
+<td style="height: 121.42px; width: 42.5057px;">
 <p><span style="font-weight: 400;">Utente</span></p>
 </td>
-<td style="width: 161.489px;">
-<p><span style="font-weight: 400;">Effettuare brevi ricerche</span></p>
+<td style="height: 121.42px; width: 165.494px;">
+<p><span style="font-weight: 400;">Riconoscimento vocale</span></p>
 </td>
-<td style="width: 755px;">
-<p><span style="font-weight: 400;">Risposte brevi a domande precise</span></p>
+<td style="height: 121.42px; width: 754px;">
+<p><span style="font-weight: 400;">Possibilit&agrave; di avere una conversazione intelligente capace di interagire con l&rsquo; utente per confermare o eventualmente chiedere ulteriori informazioni utili</span></p>
 <p><span style="font-weight: 400;">Esempio:</span></p>
 <ul>
-<li style="font-weight: 400;"><span style="font-weight: 400;">U: &ldquo;quanti anni ha Silvio Berlusconi?&ldquo;</span></li>
-<li style="font-weight: 400;"><span style="font-weight: 400;">U: &ldquo;Quanto zucchero nel Brulè?&rdquo;</span></li>
+<li style="font-weight: 400;"><span style="font-weight: 400;">Accensione luce</span></li>
+<li style="font-weight: 400;"><span style="font-weight: 400;">Impostazione sveglia</span></li>
+<li style="font-weight: 400;"><span style="font-weight: 400;">Avvio radio</span></li>
 </ul>
 </td>
-<td style="width: 63px;">
-<p><span style="font-weight: 400;">6</span></p>
-</td>
-</tr>
-<tr>
-<td style="width: 41.5114px;">
-<p><span style="font-weight: 400;">Utente</span></p>
-</td>
-<td style="width: 161.489px;">
-<p><span style="font-weight: 400;">Meteo</span></p>
-</td>
-<td style="width: 755px;">
-<p><span style="font-weight: 400;">Info automatiche / su richiesta sul meteo locale</span></p>
-<p><span style="font-weight: 400;">Esempio:</span></p>
-<ul>
-<li style="font-weight: 400;"><span style="font-weight: 400;">U: &ldquo;oggi piove?&rdquo;</span></li>
-<li style="font-weight: 400;"><span style="font-weight: 400;">S: &ldquo;buongiorno, oggi &egrave; previsto sole a trento&rdquo;</span></li>
-</ul>
-</td>
-<td style="width: 63px;">
+<td style="height: 121.42px; width: 61px;">
 <p><span style="font-weight: 400;">3</span></p>
 </td>
 </tr>
+
 </tbody>
 </table>
 
