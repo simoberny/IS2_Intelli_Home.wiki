@@ -110,7 +110,7 @@
 <p><span style="font-weight: 400;">Possibilità da parte dell'utente di impartire comandi testuali alla casa per comandare gli attuatori della casa</span></p>
 </td>
 <td style="height: 94px; width: 61px;">
-<p><span style="font-weight: 400;">3 </span></p>
+<p><span style="font-weight: 400;">4</span></p>
 </td>
 </tr>
 </tbody>
@@ -119,6 +119,22 @@
 <p><strong>Seconda release</strong></p>
 <table style="width: 1040px;">
 <tbody>
+
+<tr style="height: 57px;">
+<td style="width: 41.5114px;">
+<p><span style="font-weight: 400;">Chi</span></p>
+</td>
+<td style="width: 161.489px;">
+<p><span style="font-weight: 400;">Funzionalit&agrave;</span></p>
+</td>
+<td style="width: 755px;">
+<p><span style="font-weight: 400;">Descrizione</span></p>
+</td>
+<td style="width: 63px;">
+<p><span style="font-weight: 400;">Importanza</span></p>
+<p><span style="font-weight: 400;">(1/10)</span></p>
+</td>
+</tr>
 <tr>
 <td style="width: 41.5114px;">
 <p><span style="font-weight: 400;">Utente</span></p>
@@ -136,21 +152,6 @@
 </td>
 <td style="width: 63px;">
 <p><span style="font-weight: 400;">5</span></p>
-</td>
-</tr>
-<tr style="height: 57px;">
-<td style="width: 41.5114px;">
-<p><span style="font-weight: 400;">Chi</span></p>
-</td>
-<td style="width: 161.489px;">
-<p><span style="font-weight: 400;">Funzionalit&agrave;</span></p>
-</td>
-<td style="width: 755px;">
-<p><span style="font-weight: 400;">Descrizione</span></p>
-</td>
-<td style="width: 63px;">
-<p><span style="font-weight: 400;">Importanza</span></p>
-<p><span style="font-weight: 400;">(1/10)</span></p>
 </td>
 </tr>
 <tr>
