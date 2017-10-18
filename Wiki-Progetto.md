@@ -35,7 +35,7 @@ esempi di comandi intelligenti nel Mockup
 
 La parte software si può dividere concettualmente in diversi blocchi funzionali:
 
-* #### FRONT-END per gli input e la visualizzazione degli stati della casa (da realizzare con html css e node js) :
+* #### FRONT-END per gli input e la visualizzazione degli stati della casa (da realizzare con HTML CSS e JS) :
     pulsanti per azioni dirette su attuatori e visulizzazione stati
     box di messaggistica
     pulsante di input vocali (API.ai)
