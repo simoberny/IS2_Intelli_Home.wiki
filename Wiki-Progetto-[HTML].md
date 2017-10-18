@@ -24,7 +24,7 @@
 <p>La parte software si pu&ograve; dividere concettualmente in diversi blocchi funzionali:</p>
 <ul>
 <li>
-<h4><a id="user-content-front-end-per-gli-input-e-la-visualizzazione-degli-stati-della-casa-da-realizzare-con-html-css-e-node-js-" class="anchor" href="https://github.com/simoberny/IS2_Intelli_Home/wiki/Progetto#front-end-per-gli-input-e-la-visualizzazione-degli-stati-della-casa-da-realizzare-con-html-css-e-node-js-"></a>FRONT-END per gli input e la visualizzazione degli stati della casa (da realizzare con html css e node js) :</h4>
+<h4><a id="user-content-front-end-per-gli-input-e-la-visualizzazione-degli-stati-della-casa-da-realizzare-con-html-css-e-node-js-" class="anchor" href="https://github.com/simoberny/IS2_Intelli_Home/wiki/Progetto#front-end-per-gli-input-e-la-visualizzazione-degli-stati-della-casa-da-realizzare-con-html-css-e-node-js-"></a>FRONT-END per gli input e la visualizzazione degli stati della casa (da realizzare con HTML CSS e JS) :</h4>
 <p>pulsanti per azioni dirette su attuatori e visulizzazione stati box di messaggistica pulsante di input vocali (API.ai)</p>
 </li>
 <li>
