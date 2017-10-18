@@ -206,8 +206,10 @@ Ogni feature/ issue viene gestita su un branch separato
 
 <h4>Comunicazione</h4>
 Per una maggiore flessibilità e comodità utilizzeremo un gruppo telegram fra noi utilizzando eventuali hashtag per differenziare argomenti trattati in parallelo
-Chi fa cosa:
+
+<h4>Chi fa cosa:</h4>
 Inizialmente tutto il gruppo sarà impegnato nel far funzionare le api, poi organizzeremo un meeting per organizzare il da farsi
 
 <h1>Contributi</h1>
+
 Il lavoro svolto finora per la creazione del materiale  è stato svolto da tutti i membri in egual modo.
