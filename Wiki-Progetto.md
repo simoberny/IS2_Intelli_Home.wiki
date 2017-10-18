@@ -99,7 +99,20 @@
 <p><span style="font-weight: 400;">3 </span></p>
 </td>
 </tr>
-
+<tr style="height: 94px;">
+<td style="height: 94px; width: 42.5057px;">
+<p><span style="font-weight: 400;">Utente</span></p>
+</td>
+<td style="height: 94px; width: 165.494px;">
+<p><span style="font-weight: 400;">Comandi testuali</span></p>
+</td>
+<td style="height: 94px; width: 754px;">
+<p><span style="font-weight: 400;">Possibilità da parte dell'utente di impartire comandi testuali alla casa per comandare gli attuatori della casa</span></p>
+</td>
+<td style="height: 94px; width: 61px;">
+<p><span style="font-weight: 400;">3 </span></p>
+</td>
+</tr>
 </tbody>
 </table>
 <p>&nbsp;</p>
@@ -122,7 +135,7 @@
 </ul>
 </td>
 <td style="width: 63px;">
-<p><span style="font-weight: 400;">3</span></p>
+<p><span style="font-weight: 400;">5</span></p>
 </td>
 </tr>
 <tr style="height: 57px;">
