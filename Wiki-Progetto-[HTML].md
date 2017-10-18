@@ -170,8 +170,8 @@
 <p><span style="font-weight: 400;">Risposte brevi a domande precise</span></p>
 <p><span style="font-weight: 400;">Esempio:</span></p>
 <ul>
-<li style="font-weight: 400;"><span style="font-weight: 400;">U: &ldquo;quanti anni ha giovanni muciaccia?&ldquo;</span></li>
-<li style="font-weight: 400;"><span style="font-weight: 400;">U: &ldquo;quando compie gli anni tonio cartonio?&rdquo;</span></li>
+<li style="font-weight: 400;"><span style="font-weight: 400;">U: &ldquo;quanti anni ha Silvio Berlusconi?&ldquo;</span></li>
+<li style="font-weight: 400;"><span style="font-weight: 400;">U: &ldquo;Quanto zucchero nel Brulè?&rdquo;</span></li>
 </ul>
 </td>
 <td style="width: 63px;">
