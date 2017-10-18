@@ -99,6 +99,13 @@
 <p><span style="font-weight: 400;">3 </span></p>
 </td>
 </tr>
+
+</tbody>
+</table>
+<p>&nbsp;</p>
+<p><strong>Seconda release</strong></p>
+<table style="width: 1040px;">
+<tbody>
 <tr>
 <td style="width: 41.5114px;">
 <p><span style="font-weight: 400;">Utente</span></p>
@@ -118,13 +125,6 @@
 <p><span style="font-weight: 400;">3</span></p>
 </td>
 </tr>
-
-</tbody>
-</table>
-<p>&nbsp;</p>
-<p><strong>Seconda release</strong></p>
-<table style="width: 1040px;">
-<tbody>
 <tr style="height: 57px;">
 <td style="width: 41.5114px;">
 <p><span style="font-weight: 400;">Chi</span></p>
