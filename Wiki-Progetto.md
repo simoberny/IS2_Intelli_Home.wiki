@@ -205,7 +205,7 @@
 Ogni feature/ issue viene gestita su un branch separato. 
 
 <h4>Comunicazione</h4>
-Per una maggiore flessibilità e comodità utilizzeremo un gruppo telegram fra noi utilizzando eventuali hashtag per differenziare argomenti trattati in parallelo. Inoltre per la ripartizione del lavoro e delle feature da creare useremo Waffle
+Per una maggiore flessibilità e comodità utilizzeremo un gruppo telegram fra noi utilizzando eventuali hashtag per differenziare argomenti trattati in parallelo. Inoltre per la ripartizione del lavoro e delle feature da creare useremo Waffle [Waffle](https://waffle.io/simoberny/IS2_Intelli_Home)
 
 <h4>Chi fa cosa:</h4>
 Inizialmente tutto il gruppo sarà impegnato nel far funzionare le api, poi organizzeremo un meeting per organizzare la divisione del lavoro
