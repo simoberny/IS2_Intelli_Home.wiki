@@ -202,13 +202,13 @@
 
 <h1>Organizzazione</h1>
 <h4>Strategie di branch</h4>
-Ogni feature/ issue viene gestita su un branch separato
+Ogni feature/ issue viene gestita su un branch separato. 
 
 <h4>Comunicazione</h4>
-Per una maggiore flessibilità e comodità utilizzeremo un gruppo telegram fra noi utilizzando eventuali hashtag per differenziare argomenti trattati in parallelo
+Per una maggiore flessibilità e comodità utilizzeremo un gruppo telegram fra noi utilizzando eventuali hashtag per differenziare argomenti trattati in parallelo. Inoltre per la ripartizione del lavoro e delle feature da creare useremo Waffle
 
 <h4>Chi fa cosa:</h4>
-Inizialmente tutto il gruppo sarà impegnato nel far funzionare le api, poi organizzeremo un meeting per organizzare il da farsi
+Inizialmente tutto il gruppo sarà impegnato nel far funzionare le api, poi organizzeremo un meeting per organizzare la divisione del lavoro
 
 <h1>Contributi</h1>
 
