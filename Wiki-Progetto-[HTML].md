@@ -25,7 +25,7 @@
 <ul>
 <li>
 <h4><a id="user-content-front-end-per-gli-input-e-la-visualizzazione-degli-stati-della-casa-da-realizzare-con-html-css-e-node-js-" class="anchor" href="https://github.com/simoberny/IS2_Intelli_Home/wiki/Progetto#front-end-per-gli-input-e-la-visualizzazione-degli-stati-della-casa-da-realizzare-con-html-css-e-node-js-"></a>FRONT-END per gli input e la visualizzazione degli stati della casa (da realizzare con HTML CSS e JS) :</h4>
-<ul><li>1. Pulsanti per azioni dirette su attuatori e visualizzazione stati</li><li>2. Box di messaggistica</li><li>3. Pulsante di input vocali (API.ai)</li></ul>   
+<ul><li>Pulsanti per azioni dirette su attuatori e visualizzazione stati</li><li>Box di messaggistica</li><li>Pulsante di input vocali (API.ai)</li></ul>   
 </li>
 <li>
 <h4><a id="user-content-elaborazione-input-e-risposte-allutente-apiai-su-node-js" class="anchor" href="https://github.com/simoberny/IS2_Intelli_Home/wiki/Progetto#elaborazione-input-e-risposte-allutente-apiai-su-node-js"></a>ELABORAZIONE INPUT e RISPOSTE ALL&rsquo;UTENTE (api.ai su node js):</h4>
