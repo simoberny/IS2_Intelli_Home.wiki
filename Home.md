@@ -9,6 +9,10 @@ Front-end del sito funzionante senza libreria GPIO per Raspberry. Ovviamente tut
 <li>Socket.io</li>
 <li>Weather Underground</li>
 </ul>
+
+<hr>
+
+<h2>Presentazione progetto</h2>
 <h3><a id="user-content-gruppo" class="anchor" href="https://github.com/simoberny/IS2_Intelli_Home/wiki/Progetto#gruppo"></a>Gruppo:</h3>
 <ul>
 <li>Simone Bernab&egrave; 181046</li>
