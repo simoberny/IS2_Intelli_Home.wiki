@@ -1,4 +1,14 @@
 <h1>Wiki progetto di Ingegneria del software 2</h1>
+<h2>Prima Release</h2>
+<h4><a href="https://intelli-home.herokuapp.com/" target="_blank">Front End dimostrativo su Heroku</a></h4>
+Front-end del sito funzionante senza libreria GPIO per Raspberry. Ovviamente tutta la parte di azionamento domotico è assente.
+<h5>API utilizzate:</h5>
+<ul>
+<li>Dialogflow</li>
+<li>Bing Voice Recognition</li>
+<li>Socket.io</li>
+<li>Weather Underground</li>
+</ul>
 <h3><a id="user-content-gruppo" class="anchor" href="https://github.com/simoberny/IS2_Intelli_Home/wiki/Progetto#gruppo"></a>Gruppo:</h3>
 <ul>
 <li>Simone Bernab&egrave; 181046</li>
